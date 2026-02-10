@@ -12,3 +12,6 @@ Users are repeatedly prompted to enter a password until it meets security requir
 ## Technologies Used
 -C++
 -Control structures (loops and conditions)
+
+## Screenshots
+Screenshots provided on how the system works identifying weeak and strong password authentication 
